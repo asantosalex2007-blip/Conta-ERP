@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: #0A0A0C !important;
+  color: #E0E0E6 !important;
+  font-family: var(--font-sans);
+}
+
+/* Custom gorgeous dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F1F2E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2D2D44;
+}
+
+/* Base style resets if any light modules leak */
+input, select, textarea {
+  color-scheme: dark;
+}
+
+/* Universal global overrides for the Sophisticated Dark look */
+
+/* Modals, panels, cards */
+.bg-white {
+  background-color: #16161D !important;
+}
+
+/* Backdrops & subtler boxes */
+.bg-slate-50, .bg-[#f8f9fa], .bg-gray-50, .bg-slate-100\/50, .bg-slate-50\/50 {
+  background-color: #121217 !important;
+}
+
+/* Text selections */
+.text-slate-950, .text-slate-900, .text-slate-800, .text-gray-950, .text-gray-900, .text-gray-800, .text-zinc-900, .text-zinc-850 {
+  color: #FFFFFF !important;
+}
+
+.text-slate-700, .text-slate-600, .text-gray-700, .text-gray-600, .text-zinc-700 {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.text-slate-500, .text-slate-400, .text-gray-500, .text-gray-400, .text-zinc-500 {
+  color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Borders */
+.border-slate-100, .border-slate-200, .border-slate-300, .border-gray-100, .border-gray-200, .border-gray-300, .border-zinc-100, .border-zinc-200, .border-slate-150 {
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+/* Form controls */
+input, select, textarea, .form-input, .form-select {
+  background-color: #121217 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: #FFFFFF !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #6366F1 !important; /* Indigo accent focal ring */
+  box-shadow: 0 0 0 1px #6366F1 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Standard buttons - turn slate into elegant indigo */
+.bg-slate-900, .bg-slate-950, .bg-zinc-900, .bg-black {
+  background-color: #6366F1 !important;
+  color: #FFFFFF !important;
+}
+.bg-slate-900:hover, .bg-slate-950:hover, .bg-zinc-900:hover, .bg-black:hover {
+  background-color: #4F46E5 !important;
+}
+
+/* Custom Emerald buttons can stay emerald, but style nicely */
+.bg-emerald-600, .bg-emerald-700 {
+  background-color: #10B981 !important;
+  color: #FFFFFF !important;
+}
+.bg-emerald-600:hover, .bg-emerald-700:hover {
+  background-color: #059669 !important;
+}
+
+/* Badges & Pills */
+.bg-indigo-50 {
+  background-color: rgba(99, 102, 241, 0.12) !important;
+}
+.text-indigo-600, .text-indigo-700, .text-indigo-800 {
+  color: #818CF8 !important;
+}
+.bg-indigo-100 {
+  background-color: rgba(99, 102, 241, 0.2) !important;
+}
+
+.bg-emerald-100 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+.text-emerald-700, .text-emerald-800 {
+  color: #34D399 !important;
+}
+
+.bg-rose-50, .bg-rose-100, .bg-red-50, .bg-red-100 {
+  background-color: rgba(239, 68, 68, 0.1) !important;
+}
+.text-rose-605, .text-rose-700, .text-rose-800, .text-red-600, .text-red-700, .text-red-800 {
+  color: #F87171 !important;
+}
+
+.bg-amber-50, .bg-amber-100, .bg-yellow-50, .bg-yellow-105 {
+  background-color: rgba(245, 158, 11, 0.1) !important;
+}
+.text-amber-600, .text-amber-700, .text-amber-800, .text-yellow-600, .text-yellow-700 {
+  color: #FBBF24 !important;
+}
+
+/* Selection and Sub navigation tabs highlighting */
+.border-b-2 {
+  border-bottom-width: 2px !important;
+}
+.border-emerald-500, .border-emerald-600 {
+  border-color: #6366F1 !important; /* Make dynamic tabs underline Indigo */
+}
+
+/* Table rows styling */
+tr, .divide-y {
+  border-color: rgba(255, 255, 255, 0.05) !important;
+}
+.hover\:bg-slate-50:hover, .hover\:bg-slate-100\/50:hover, .hover\:bg-slate-100:hover, .hover\:bg-gray-50:hover {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+}
+th {
+  background-color: #121217 !important;
+  color: rgba(255, 255, 255, 0.45) !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+}
+
+/* Modals view details / popups overlays */
+.fixed.inset-0.bg-black.bg-opacity-50 {
+  background-color: rgba(0, 0, 0, 0.75) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+/* Verification OTP bypass container in login screen */
+.bg-blue-50 {
+  background-color: rgba(59, 130, 246, 0.1) !important;
+  border-color: rgba(59, 130, 246, 0.3) !important;
+}
+.text-blue-600, .text-blue-700, .text-blue-800, .text-blue-900 {
+  color: #60A5FA !important;
+}
+.bg-blue-100 {
+  background-color: rgba(59, 130, 246, 0.2) !important;
+}
+

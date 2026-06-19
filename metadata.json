@@ -1,0 +1,6 @@
+{
+  "name": "ContaPro ERP",
+  "description": "ERP de contabilidad para gestion de empresas, finanzas e informes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
